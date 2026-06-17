@@ -1,0 +1,132 @@
+.header {
+  margin: 60px 0 80px;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 40px;
+}
+
+.massiveTitle {
+  font-size: 160px;
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -6px;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: var(--text-secondary);
+  max-width: 500px;
+  line-height: 1.5;
+}
+
+.directory {
+  margin-bottom: 120px;
+  display: flex;
+  flex-direction: column;
+}
+
+.categoryRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 0;
+  border-bottom: 1px dashed var(--border-color);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  color: var(--text-primary);
+}
+
+.categoryRow:hover {
+  background-color: var(--border-color);
+  color: var(--bg-color);
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.rowLeft {
+  display: flex;
+  align-items: baseline;
+  gap: 40px;
+}
+
+.index {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.categoryRow:hover .index {
+  color: var(--bg-color);
+  opacity: 0.7;
+}
+
+.categoryName {
+  font-size: 80px;
+  font-weight: 900;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  margin: 0;
+  line-height: 1;
+}
+
+.rowRight {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.count {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.arrow {
+  font-size: 40px;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.categoryRow:hover .arrow {
+  transform: translateX(10px);
+}
+
+@media (max-width: 1024px) {
+  .massiveTitle {
+    font-size: 100px;
+    letter-spacing: -3px;
+  }
+  .categoryName {
+    font-size: 56px;
+  }
+}
+
+@media (max-width: 768px) {
+  .massiveTitle {
+    font-size: 64px;
+    letter-spacing: -2px;
+  }
+  .categoryRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 30px 0;
+  }
+  .rowLeft {
+    gap: 20px;
+  }
+  .categoryName {
+    font-size: 40px;
+  }
+  .rowRight {
+    width: 100%;
+    justify-content: space-between;
+    padding-left: 40px;
+  }
+  .categoryRow:hover {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}

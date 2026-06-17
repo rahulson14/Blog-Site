@@ -1,0 +1,76 @@
+:root {
+  --bg-color: #e9e9e9; /* Matched exactly to iPad image background #e9e9e9 */
+  --text-primary: #111111;
+  --text-secondary: #555555;
+  --border-color: #111111;
+  --bg-dark: #111111;
+  --text-light: #ffffff;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: normal;
+}
+
+.serif {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+.sans {
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+}
+
+/* Custom Container */
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+
+/* Reusable Utilities */
+.dashed-border {
+  border: 1px dashed var(--border-color);
+}
+
+.dashed-border-top {
+  border-top: 1px dashed var(--border-color);
+}
+
+.dashed-border-bottom {
+  border-bottom: 1px dashed var(--border-color);
+}
+
+.solid-border {
+  border: 1px solid var(--border-color);
+}
+
+.solid-border-top {
+  border-top: 1px solid var(--border-color);
+}
+
+.solid-border-bottom {
+  border-bottom: 1px solid var(--border-color);
+}

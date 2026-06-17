@@ -1,0 +1,17 @@
+1. Projects
+What goes here: Each significant project gets its own post. Structure: what problem it solves, your approach/architecture, tech stack used, challenges you hit, screenshots/demo links, and what you'd improve. This is your portfolio — quality over quantity, 3-5 solid writeups beat 15 thin ones.
+
+2. Notes
+What goes here: Concept explanations written for your past confused self. Example titles: "How JWT authentication actually works", "Understanding event loops in JavaScript", "Database indexing explained simply". These are evergreen, SEO-friendly, and show depth of understanding.
+
+3. Journal
+What goes here: Time-stamped, process-oriented posts. "Week 3 building my chat app — hit a wall with WebSockets", "Today I finally understood Docker networking", "6 months of learning Rust: what I'd do differently". Casual tone is fine here — this is where personality shows.
+
+4. Career
+What goes here: Job search and grad-life content. Resume tips that worked for you, interview experiences (DSA rounds, system design, behavioral), application tracking insights, "what nobody tells you about being a fresher", salary negotiation if relevant later. Highly searchable by other students in your position.
+
+5. Opinions
+What goes here: This is your catch-all for reactions and takes — including tech news commentary. Examples: "Why I think [new framework] is overhyped", "My thoughts on [AI tool] after using it for a week", "Is [popular tech] still worth learning in 2026?". Keep these occasional (1-2/month) so they feel considered, not reactive.
+
+
+Quick decision rule: If it's about something you built → Projects. If it's explaining a concept → Notes. If it's about your process/timeline → Journal. If it's about jobs/career → Career. If it's your take/reaction on anything else (including news) → Opinions.
